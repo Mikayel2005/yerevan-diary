@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ереван: Визуальный дневник путешествий</title>
+    <style>
+        /* 🎨 АТМОСФЕРА ПРЕМИАЛЬНОГО ЖУРНАЛА (ТЕМА АРМЯНСКОГО КОВРА) */
+        body {
+            font-family: "Georgia", serif;
+            line-height: 1.8;
+            background-color: #5c1d1d; /* Благородный винно-бордовый цвет ковра */
+            color: #f7f3eb; /* Мягкий цвет слоновой кости для легкого чтения */
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Центральный журнальный блок */
+        .blog-container {
+            max-width: 750px;
+            margin: 30px auto;
+            background-color: rgba(43, 12, 12, 0.85); /* Глубокий плотный фон */
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+            /* Тонкие пунктирные золотые границы */
+            border-left: 1px dashed #d49a3b;
+            border-right: 1px dashed #d49a3b;
+        }
+
+        /* Шапка журнала */
+        header {
+            text-align: center;
+            border-bottom: 2px dashed #d49a3b;
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+        }
+
+        .category {
+            font-family: -apple-system, sans-serif;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            color: #e5ad4f; /* Яркое золото */
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            line-height: 1.2;
+            margin: 15px 0 5px;
+            color: #ffffff;
+            font-weight: normal;
+        }
+
+        .blog-subtitle {
+            color: #dfd5c6;
+            font-size: 1.1rem;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* Стили постов и глав */
+        .post {
+            margin-bottom: 50px;
+        }
+
+        .post-title {
+            font-family: -apple-system, sans-serif;
+            font-size: 1.7rem;
+            margin: 20px 0 12px;
+            color: #e5ad4f; /* Золотые подзаголовки */
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        /* 📸 ЖУРНАЛЬНАЯ РАМКА ДЛЯ КАРТИНОК */
+        .image-wrap {
+            width: 100%;
+            overflow: hidden;
+            border-radius: 6px;
+            border: 2px solid #401313;
+            /* Золотой внутренний кант в стиле книжного переплета */
+            outline: 1px solid #d49a3b;
+            outline-offset: -10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+
+        .image-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+            /* Элегантное мягкое увеличение фото при наведении мышки */
+            transition: transform 0.4s ease;
+        }
+
+        .image-wrap img:hover {
+            transform: scale(1.03);
+        }
+
+        .post p {
+            font-size: 1.2rem;
+            line-height: 1.75;
+            color: #f0e6d2;
+            margin: 15px 0 0 0;
+            text-align: justify;
+        }
+
+        /* Вводный абзац статьи (Лид) */
+        .lead-text {
+            font-size: 1.35rem;
+            line-height: 1.7;
+            color: #ffffff;
+            font-style: italic;
+            border-left: 3px solid #d49a3b;
+            padding-left: 15px;
+            margin-bottom: 40px;
+        }
+
+        /* Орнаментальный разделитель глав */
+        .carpet-divider {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.2rem;
+            color: #e5ad4f;
+            letter-spacing: 8px;
+        }
+
+        /* Музейная врезка для Эребуни */
+        .museum-box {
+            background-color: #2b0a0a;
+            border-left: 4px solid #e5ad4f;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .museum-box p {
+            font-size: 1.15rem;
+            margin: 0;
+            color: #dfd5c6;
+        }
+
+        /* 📰 ТРЕХКОЛОНОЧНЫЙ ИЗДАТЕЛЬСКИЙ ПОДВАЛ */
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px dashed #d49a3b;
+            color: #a58e8e;
+            font-family: -apple-system, sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-center {
+            color: #e5ad4f;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.9rem; }
+            .post-title { font-size: 1.4rem; }
+            .post p { font-size: 1.1rem; }
+            .footer-grid { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-container">
+        
+        <!-- Шапка -->
+        <header>
+            <div class="category">Культурный репортаж</div>
+            <h1>Розовый туф, эхо Эребуни и ритмы Каскада</h1>
+            <p class="blog-subtitle">Визуальный дневник о культуре, истории и атмосфере Еревана</p>
+        </header>
+
+        <main>
+            <!-- Вводный лид-абзац -->
+            <p class="lead-text">
+                Ереван — одна из старейших непрерывно населённых столиц мира. За строгими фасадами из вулканического камня скрывается невероятно живой, гостеприимный и фотогеничный мегаполис, бережно хранящий наследие тысячелетий.
+            </p>
+
+            <!-- Глава 1 -->
+            <div class="post">
+                <div class="image-wrap">
+                    <img src="yerevan1.jpg" alt="Архитектура Еревана">
+                </div>
+                <h2 class="post-title">Розовый туф и солнечные улицы</h2>
+                <p>Ереван во всём мире называют «Розовым городом». Большинство культовых зданий в самом центре облицованы редким вулканическим камнем — туфом. В зависимости от угла падения солнечных лучей фасады домов плавно меняют свой цвет в течение дня — от нежно-кремового на рассвете до глубокого пурпурно-охристого в лучах закатного солнца.</p>
+            </div>
+
+            <div class="carpet-divider">♦ ❖ ♦</div>
+
+            <!-- Глава 2 (Новая: Эребуни) -->
+            <div class="post">
+                <div class="image-wrap">
+                    <img src="yerevan14.jpg" alt="Древняя крепость Эребуни">
+                </div>
+                <h2 class="post-title">Эхо древней цивилизации Урарту</h2>
+                <p>История города началась в 782 году до нашей эры, когда царь урартского государства Аргишти I приказал воздвигнуть мощную военную крепость Эребуни на холме Арин-Берд. Найденная археологами базальтовая плита с клинописью сегодня считается официальным «каменным паспортом» Еревана, который на 29 лет старше Рима.</p>
+                <div class="museum-box">
+                    <p><i>«Величием бога Халди Аргишти, сын Менуа, эту могущественную крепость построил для могущества страны...»</i> — гласит текст древней летописи.</p>
+                </div>
+            </div>
+
+            <div class="carpet-divider">♦ ❖ ♦</div>
+
+            <!-- Глава 3 (Новая: Религия и Хачкары) -->
+            <div class="post">
+                <div class="image-wrap">
+                    <img src="yerevan7.jpg" alt="Армянские хачкары">
+                </div>
+                <h2 class="post-title">Искусство в камне: Священные Хачкары</h2>
+                <p>Армения — первая страна в мире, принявшая христианство на государственном уровне в 301 году нашей эры. Главным визуальным символом веры и национальной культуры стали хачкары («крест-камни»). Это уникальные стелы с ювелирной ручной резьбой, узоры которых никогда не повторяются дважды. Сегодня это древнее мастерство признано всемирным наследием ЮНЕСКО.</p>
+            </div>
+
+            <div class="carpet-divider">♦ ❖ ♦</div>
+
+            <!-- Глава 4 -->
+            <div class="post">
+                <div class="image-wrap">
+                    <img src="yerevan3.jpg" alt="Большой Каскад">
+                </div>
+                <h2 class="post-title">Масштаб архитектурного Каскада</h2>
+                <p>Главным местом притяжения творческой молодёжи и путешественников является Каскад. Это монументальная многоуровневая лестница из светлого травертина, украшенная скульптурами мировых мастеров. Преодолев её ступени, вы получаете главный приз — захватывающую панораму города и парящий над горизонтом заснеженный силуэт священной горы Арарат.</p>
+            </div>
+
+            <div class="carpet-divider">♦ ❖ ♦</div>
+
+            <!-- Глава 5 -->
+            <div class="post">
+                <div class="image-wrap">
+                    <img src="yerevan5.jpg" alt="Армянское гостеприимство и кухня">
+                </div>
+                <h2 class="post-title">Вкус и традиции локальной кухни</h2>
+                <p>Погружение в атмосферу Еревана будет неполным без его знаменитой гастрономии. Воздух улиц пропитан тонкими ароматами: здесь из печей-тониров достают горячий лаваш, подают сочную толму в виноградных листьях и бережно варят традиционный кофе по-восточному на раскалённом речном песке в тени старых уютных двориков.</p>
+            </div>
+        </main>
+
+        <!-- Настоящий трехколоночный журнальный подвал -->
+        <footer>
+            <div class="footer-grid">
+                <div>© 2026 Независимый путеводитель.</div>
+                <div class="footer-center">❖ EVN ❖</div>
+                <div>Collector's Digital Edition</div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
